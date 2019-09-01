@@ -3,6 +3,7 @@
 𝛼 Stage 🥚
 ## Now Developing
 - Write more tests 📜
+  - Use CI
 - Make code cleaner 🧹
 - Write the documentaion 🖊
 ## Now investigating
