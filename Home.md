@@ -1,6 +1,6 @@
 # Welcome to the scenn wiki!
 ## Current Status
-𝛼 Stage
+𝛼 Stage 🥚
 ## Now Developing;
 - Write more tests 📜
 - Make code cleaner 🧹
